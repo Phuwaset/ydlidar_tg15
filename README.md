@@ -88,6 +88,12 @@ map
 | Scan Frequency | 10Hz |
 | Points/scan | 2030 |
 
+## Preview
+
+![RViz2 LaserScan](https://github.com/user-attachments/assets/c20d0e47-fdc5-484f-9836-8afe78ab7cc2)
+
+![RViz2 LaserScan View](https://github.com/user-attachments/assets/acc9c09d-5325-4c25-ac73-5a75f3feb0da)
+
 ## Notes
 
 - Checksum errors at startup (~1s) are normal — SDK auto-detects intensity bit
